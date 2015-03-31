@@ -75,9 +75,11 @@ ifneq ($(strip $(TARGET_$(my_2nd_arch_prefix)CPU_VARIANT)),scorpion)
 ifneq ($(strip $(TARGET_$(my_2nd_arch_prefix)CPU_VARIANT)),cortex-a53)
 ifneq ($(strip $(TARGET_$(my_2nd_arch_prefix)CPU_VARIANT)),cortex-a9)
 ifneq ($(strip $(TARGET_$(my_2nd_arch_prefix)CPU_VARIANT)),denver)
+ifneq ($(TARGET_BOARD_PLATFORM),exynos4)
 libc_bionic_src_files_arm += \
     upstream-openbsd/lib/libc/string/stpcpy.c \
     upstream-openbsd/lib/libc/string/bcopy.c
+endif
 endif
 endif
 endif
