@@ -14,6 +14,5 @@
 # limitations under the License.
 #
 
-LOCAL_PATH := $(call my-dir)
-
+LOCAL_PATH := $(call_my-dir)
 include $(call all-subdir-makefiles)
